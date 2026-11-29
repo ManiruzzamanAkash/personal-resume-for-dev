@@ -2,6 +2,14 @@
   "_comment": "Source of truth for the blog index. Each entry is { file, slug, title, date, category, excerpt } so the SEO engine and sitemap can reflect content without parsing every .md. Plain-string entries are still accepted for back-compat.",
   "articles": [
     {
+      "file": "open-sourcing-lara-dashboard-decisions-behind-laravel-admin-cms.md",
+      "slug": "open-sourcing-lara-dashboard-decisions-behind-laravel-admin-cms",
+      "title": "Open-sourcing Lara Dashboard: decisions behind a Laravel admin CMS",
+      "date": "2026-11-29",
+      "category": "Laravel",
+      "excerpt": "Every Laravel project rebuilds the same admin: users, roles, settings, posts, logs. Here are the architecture decisions behind Lara Dashboard, the open-source TALL-stack CMS I founded, and what each one costs."
+    },
+    {
       "file": "event-driven-laravel-events-listeners-when-they-hurt.md",
       "slug": "event-driven-laravel-events-listeners-when-they-hurt",
       "title": "Event-driven Laravel: events, listeners and when they hurt",

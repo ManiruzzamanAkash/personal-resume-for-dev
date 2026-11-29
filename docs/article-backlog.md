@@ -14,7 +14,6 @@ Format: `- [ ] Working title — format — category — main reader`
 
 ## Queue
 
-- [ ] Open-sourcing Lara Dashboard: decisions behind a Laravel admin CMS — architecture teardown — Laravel — hiring managers
 - [ ] AWS cost review for a small Laravel/WordPress setup — problem audit — DevOps & Cloud — founders
 - [ ] Testing WordPress plugins: what I unit test, integration test, and skip — deep-dive — WordPress — engineers
 - [ ] WooCommerce product search that scales past the default query — deep-dive — WooCommerce — engineers
@@ -52,3 +51,4 @@ Format: `- [ ] Working title — format — category — main reader`
 - [x] What a senior engineer actually owns, beyond writing code → /article/what-a-senior-engineer-owns-beyond-writing-code/ (2026-11-26)
 - [x] Core Web Vitals on WordPress: the fixes that matter for sales → /article/core-web-vitals-wordpress-fixes-that-matter-for-sales/ (2026-11-27)
 - [x] Event-driven Laravel: events, listeners and when they hurt → /article/event-driven-laravel-events-listeners-when-they-hurt/ (2026-11-28)
+- [x] Open-sourcing Lara Dashboard: decisions behind a Laravel admin CMS → /article/open-sourcing-lara-dashboard-decisions-behind-laravel-admin-cms/ (2026-11-29)
