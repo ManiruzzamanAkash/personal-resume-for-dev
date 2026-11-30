@@ -2,6 +2,14 @@
   "_comment": "Source of truth for the blog index. Each entry is { file, slug, title, date, category, excerpt } so the SEO engine and sitemap can reflect content without parsing every .md. Plain-string entries are still accepted for back-compat.",
   "articles": [
     {
+      "file": "aws-cost-review-small-laravel-wordpress-setup.md",
+      "slug": "aws-cost-review-small-laravel-wordpress-setup",
+      "title": "AWS cost review for a small Laravel or WordPress setup",
+      "date": "2026-11-30",
+      "category": "DevOps & Cloud",
+      "excerpt": "Small Laravel and WordPress setups on AWS rarely get expensive because of traffic. They get expensive from idle resources, defaults nobody changed and data paths nobody drew. Here is the cost review I run, in the order I run it."
+    },
+    {
       "file": "open-sourcing-lara-dashboard-decisions-behind-laravel-admin-cms.md",
       "slug": "open-sourcing-lara-dashboard-decisions-behind-laravel-admin-cms",
       "title": "Open-sourcing Lara Dashboard: decisions behind a Laravel admin CMS",
