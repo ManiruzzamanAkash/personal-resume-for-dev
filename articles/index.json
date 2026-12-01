@@ -2,6 +2,14 @@
   "_comment": "Source of truth for the blog index. Each entry is { file, slug, title, date, category, excerpt } so the SEO engine and sitemap can reflect content without parsing every .md. Plain-string entries are still accepted for back-compat.",
   "articles": [
     {
+      "file": "testing-wordpress-plugins-unit-integration-what-to-skip.md",
+      "slug": "testing-wordpress-plugins-unit-integration-what-to-skip",
+      "title": "Testing WordPress plugins: what I unit test, integration test, and skip",
+      "date": "2026-12-01",
+      "category": "WordPress",
+      "excerpt": "Most WordPress plugin test suites are either missing or slow, brittle and mocking WordPress itself. Here is how I split unit, integration and end-to-end tests so the suite catches real regressions and stays fast enough to run."
+    },
+    {
       "file": "aws-cost-review-small-laravel-wordpress-setup.md",
       "slug": "aws-cost-review-small-laravel-wordpress-setup",
       "title": "AWS cost review for a small Laravel or WordPress setup",

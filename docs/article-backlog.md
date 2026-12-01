@@ -14,7 +14,6 @@ Format: `- [ ] Working title — format — category — main reader`
 
 ## Queue
 
-- [ ] Testing WordPress plugins: what I unit test, integration test, and skip — deep-dive — WordPress — engineers
 - [ ] WooCommerce product search that scales past the default query — deep-dive — WooCommerce — engineers
 - [ ] Rescuing a stalled software project: the first 30 days — career / leadership — Career — hiring managers
 - [ ] Building vs buying an LMS or membership plugin for a WordPress business — decision guide — WordPress — founders
@@ -52,3 +51,4 @@ Format: `- [ ] Working title — format — category — main reader`
 - [x] Event-driven Laravel: events, listeners and when they hurt → /article/event-driven-laravel-events-listeners-when-they-hurt/ (2026-11-28)
 - [x] Open-sourcing Lara Dashboard: decisions behind a Laravel admin CMS → /article/open-sourcing-lara-dashboard-decisions-behind-laravel-admin-cms/ (2026-11-29)
 - [x] AWS cost review for a small Laravel or WordPress setup → /article/aws-cost-review-small-laravel-wordpress-setup/ (2026-11-30)
+- [x] Testing WordPress plugins: what I unit test, integration test, and skip → /article/testing-wordpress-plugins-unit-integration-what-to-skip/ (2026-12-01)
