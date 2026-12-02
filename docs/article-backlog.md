@@ -14,11 +14,15 @@ Format: `- [ ] Working title — format — category — main reader`
 
 ## Queue
 
-- [ ] WooCommerce product search that scales past the default query — deep-dive — WooCommerce — engineers
 - [ ] Rescuing a stalled software project: the first 30 days — career / leadership — Career — hiring managers
 - [ ] Building vs buying an LMS or membership plugin for a WordPress business — decision guide — WordPress — founders
 - [ ] Background jobs in a React admin: progress, retries and honest UI states — deep-dive — React & Frontend — engineers
 - [ ] Guardrails for AI agents that can write to production data — architecture teardown — AI Engineering — hiring managers
+- [ ] Laravel API versioning without breaking mobile and partner clients — deep-dive — Laravel — engineers
+- [ ] Choosing a payment gateway for a WordPress store selling across borders — decision guide — WooCommerce — founders
+- [ ] Roles and permissions for a WordPress site run by editors, contractors and agencies — problem audit — WordPress — agencies
+- [ ] Signs your Laravel app has outgrown its first server setup — problem audit — DevOps & Cloud — founders
+- [ ] Onboarding a new engineer onto a plugin codebase in two weeks — career / leadership — Career — hiring managers
 
 ## Done
 
@@ -52,3 +56,4 @@ Format: `- [ ] Working title — format — category — main reader`
 - [x] Open-sourcing Lara Dashboard: decisions behind a Laravel admin CMS → /article/open-sourcing-lara-dashboard-decisions-behind-laravel-admin-cms/ (2026-11-29)
 - [x] AWS cost review for a small Laravel or WordPress setup → /article/aws-cost-review-small-laravel-wordpress-setup/ (2026-11-30)
 - [x] Testing WordPress plugins: what I unit test, integration test, and skip → /article/testing-wordpress-plugins-unit-integration-what-to-skip/ (2026-12-01)
+- [x] WooCommerce product search that scales past the default query → /article/woocommerce-product-search-that-scales-past-default-query/ (2026-12-02)

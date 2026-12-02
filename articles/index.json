@@ -2,6 +2,14 @@
   "_comment": "Source of truth for the blog index. Each entry is { file, slug, title, date, category, excerpt } so the SEO engine and sitemap can reflect content without parsing every .md. Plain-string entries are still accepted for back-compat.",
   "articles": [
     {
+      "file": "woocommerce-product-search-that-scales-past-default-query.md",
+      "slug": "woocommerce-product-search-that-scales-past-default-query",
+      "title": "WooCommerce product search that scales past the default query",
+      "date": "2026-12-02",
+      "category": "WooCommerce",
+      "excerpt": "Default WooCommerce search scans every product row with LIKE, ignores SKUs and attributes, and ranks poorly. Here is how I decide between tuning MySQL, a search index table, and a dedicated search engine as the catalog grows."
+    },
+    {
       "file": "testing-wordpress-plugins-unit-integration-what-to-skip.md",
       "slug": "testing-wordpress-plugins-unit-integration-what-to-skip",
       "title": "Testing WordPress plugins: what I unit test, integration test, and skip",
