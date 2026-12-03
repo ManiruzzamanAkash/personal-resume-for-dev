@@ -14,7 +14,6 @@ Format: `- [ ] Working title — format — category — main reader`
 
 ## Queue
 
-- [ ] Rescuing a stalled software project: the first 30 days — career / leadership — Career — hiring managers
 - [ ] Building vs buying an LMS or membership plugin for a WordPress business — decision guide — WordPress — founders
 - [ ] Background jobs in a React admin: progress, retries and honest UI states — deep-dive — React & Frontend — engineers
 - [ ] Guardrails for AI agents that can write to production data — architecture teardown — AI Engineering — hiring managers
@@ -57,3 +56,4 @@ Format: `- [ ] Working title — format — category — main reader`
 - [x] AWS cost review for a small Laravel or WordPress setup → /article/aws-cost-review-small-laravel-wordpress-setup/ (2026-11-30)
 - [x] Testing WordPress plugins: what I unit test, integration test, and skip → /article/testing-wordpress-plugins-unit-integration-what-to-skip/ (2026-12-01)
 - [x] WooCommerce product search that scales past the default query → /article/woocommerce-product-search-that-scales-past-default-query/ (2026-12-02)
+- [x] Rescuing a stalled software project: the first 30 days → /article/rescuing-stalled-software-project-first-30-days/ (2026-12-03)
