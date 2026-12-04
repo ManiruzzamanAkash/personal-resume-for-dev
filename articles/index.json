@@ -2,6 +2,14 @@
   "_comment": "Source of truth for the blog index. Each entry is { file, slug, title, date, category, excerpt } so the SEO engine and sitemap can reflect content without parsing every .md. Plain-string entries are still accepted for back-compat.",
   "articles": [
     {
+      "file": "build-vs-buy-lms-membership-plugin-wordpress.md",
+      "slug": "build-vs-buy-lms-membership-plugin-wordpress",
+      "title": "Build or buy an LMS or membership plugin for WordPress?",
+      "date": "2026-12-04",
+      "category": "WordPress",
+      "excerpt": "Most WordPress course and membership businesses should buy the plugin and build only the parts that make them different. Here is how I decide what to buy, what to extend, and when a custom build is worth it."
+    },
+    {
       "file": "rescuing-stalled-software-project-first-30-days.md",
       "slug": "rescuing-stalled-software-project-first-30-days",
       "title": "Rescuing a stalled software project: the first 30 days",
