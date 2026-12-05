@@ -14,7 +14,6 @@ Format: `- [ ] Working title — format — category — main reader`
 
 ## Queue
 
-- [ ] Background jobs in a React admin: progress, retries and honest UI states — deep-dive — React & Frontend — engineers
 - [ ] Guardrails for AI agents that can write to production data — architecture teardown — AI Engineering — hiring managers
 - [ ] Laravel API versioning without breaking mobile and partner clients — deep-dive — Laravel — engineers
 - [ ] Choosing a payment gateway for a WordPress store selling across borders — decision guide — WooCommerce — founders
@@ -57,3 +56,4 @@ Format: `- [ ] Working title — format — category — main reader`
 - [x] WooCommerce product search that scales past the default query → /article/woocommerce-product-search-that-scales-past-default-query/ (2026-12-02)
 - [x] Rescuing a stalled software project: the first 30 days → /article/rescuing-stalled-software-project-first-30-days/ (2026-12-03)
 - [x] Build or buy an LMS or membership plugin for WordPress? → /article/build-vs-buy-lms-membership-plugin-wordpress/ (2026-12-04)
+- [x] Background jobs in a React admin: progress, retries, honest UI → /article/background-jobs-react-admin-progress-retries-honest-ui-states/ (2026-12-05)

@@ -2,6 +2,14 @@
   "_comment": "Source of truth for the blog index. Each entry is { file, slug, title, date, category, excerpt } so the SEO engine and sitemap can reflect content without parsing every .md. Plain-string entries are still accepted for back-compat.",
   "articles": [
     {
+      "file": "background-jobs-react-admin-progress-retries-honest-ui-states.md",
+      "slug": "background-jobs-react-admin-progress-retries-honest-ui-states",
+      "title": "Background jobs in a React admin: progress, retries, honest UI",
+      "date": "2026-12-05",
+      "category": "React & Frontend",
+      "excerpt": "Exports, imports and bulk edits run in the background, but most admin screens show a spinner that lies about it. Here is how I model job state, poll it, retry safely and show staff what is really happening."
+    },
+    {
       "file": "build-vs-buy-lms-membership-plugin-wordpress.md",
       "slug": "build-vs-buy-lms-membership-plugin-wordpress",
       "title": "Build or buy an LMS or membership plugin for WordPress?",
