@@ -14,7 +14,6 @@ Format: `- [ ] Working title — format — category — main reader`
 
 ## Queue
 
-- [ ] Guardrails for AI agents that can write to production data — architecture teardown — AI Engineering — hiring managers
 - [ ] Laravel API versioning without breaking mobile and partner clients — deep-dive — Laravel — engineers
 - [ ] Choosing a payment gateway for a WordPress store selling across borders — decision guide — WooCommerce — founders
 - [ ] Roles and permissions for a WordPress site run by editors, contractors and agencies — problem audit — WordPress — agencies
@@ -57,3 +56,4 @@ Format: `- [ ] Working title — format — category — main reader`
 - [x] Rescuing a stalled software project: the first 30 days → /article/rescuing-stalled-software-project-first-30-days/ (2026-12-03)
 - [x] Build or buy an LMS or membership plugin for WordPress? → /article/build-vs-buy-lms-membership-plugin-wordpress/ (2026-12-04)
 - [x] Background jobs in a React admin: progress, retries, honest UI → /article/background-jobs-react-admin-progress-retries-honest-ui-states/ (2026-12-05)
+- [x] Guardrails for AI agents that write to production data → /article/guardrails-ai-agents-write-production-data/ (2026-12-06)

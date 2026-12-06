@@ -2,6 +2,14 @@
   "_comment": "Source of truth for the blog index. Each entry is { file, slug, title, date, category, excerpt } so the SEO engine and sitemap can reflect content without parsing every .md. Plain-string entries are still accepted for back-compat.",
   "articles": [
     {
+      "file": "guardrails-ai-agents-write-production-data.md",
+      "slug": "guardrails-ai-agents-write-production-data",
+      "title": "Guardrails for AI agents that write to production data",
+      "date": "2026-12-06",
+      "category": "AI Engineering",
+      "excerpt": "An AI agent that can change orders, customers or content needs limits the model cannot talk its way past. Here is the architecture I use: typed proposals, risk tiers, blast-radius caps, a scoped identity and an audit trail."
+    },
+    {
       "file": "background-jobs-react-admin-progress-retries-honest-ui-states.md",
       "slug": "background-jobs-react-admin-progress-retries-honest-ui-states",
       "title": "Background jobs in a React admin: progress, retries, honest UI",
