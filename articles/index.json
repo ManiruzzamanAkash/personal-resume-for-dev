@@ -2,6 +2,14 @@
   "_comment": "Source of truth for the blog index. Each entry is { file, slug, title, date, category, excerpt } so the SEO engine and sitemap can reflect content without parsing every .md. Plain-string entries are still accepted for back-compat.",
   "articles": [
     {
+      "file": "laravel-api-versioning-without-breaking-mobile-partner-clients.md",
+      "slug": "laravel-api-versioning-without-breaking-mobile-partner-clients",
+      "title": "Laravel API versioning without breaking mobile and partner clients",
+      "date": "2026-12-07",
+      "category": "Laravel",
+      "excerpt": "Once a mobile app or partner integration depends on your Laravel API, a renamed field can break users you cannot reach. Here is how I decide what needs a new version, structure v1 and v2, and retire old versions on a schedule."
+    },
+    {
       "file": "guardrails-ai-agents-write-production-data.md",
       "slug": "guardrails-ai-agents-write-production-data",
       "title": "Guardrails for AI agents that write to production data",

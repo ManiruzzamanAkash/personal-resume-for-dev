@@ -14,11 +14,15 @@ Format: `- [ ] Working title — format — category — main reader`
 
 ## Queue
 
-- [ ] Laravel API versioning without breaking mobile and partner clients — deep-dive — Laravel — engineers
 - [ ] Choosing a payment gateway for a WordPress store selling across borders — decision guide — WooCommerce — founders
 - [ ] Roles and permissions for a WordPress site run by editors, contractors and agencies — problem audit — WordPress — agencies
 - [ ] Signs your Laravel app has outgrown its first server setup — problem audit — DevOps & Cloud — founders
 - [ ] Onboarding a new engineer onto a plugin codebase in two weeks — career / leadership — Career — hiring managers
+- [ ] Laravel Sanctum tokens for mobile apps: scopes, expiry and revocation done properly — deep-dive — Laravel — engineers
+- [ ] Livewire or React for a Laravel admin panel: how I choose — decision guide — Laravel — founders
+- [ ] Signs your WooCommerce store's database needs attention before Black Friday — problem audit — WooCommerce — store owners
+- [ ] How a WordPress plugin should be shaped to survive five years of releases — architecture teardown — Architecture — hiring managers
+- [ ] Mentoring a junior engineer through their first production incident — career / leadership — Career — hiring managers
 
 ## Done
 
@@ -57,3 +61,4 @@ Format: `- [ ] Working title — format — category — main reader`
 - [x] Build or buy an LMS or membership plugin for WordPress? → /article/build-vs-buy-lms-membership-plugin-wordpress/ (2026-12-04)
 - [x] Background jobs in a React admin: progress, retries, honest UI → /article/background-jobs-react-admin-progress-retries-honest-ui-states/ (2026-12-05)
 - [x] Guardrails for AI agents that write to production data → /article/guardrails-ai-agents-write-production-data/ (2026-12-06)
+- [x] Laravel API versioning without breaking mobile and partner clients → /article/laravel-api-versioning-without-breaking-mobile-partner-clients/ (2026-12-07)
