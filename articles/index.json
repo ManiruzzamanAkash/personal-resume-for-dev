@@ -2,6 +2,14 @@
   "_comment": "Source of truth for the blog index. Each entry is { file, slug, title, date, category, excerpt } so the SEO engine and sitemap can reflect content without parsing every .md. Plain-string entries are still accepted for back-compat.",
   "articles": [
     {
+      "file": "wordpress-user-roles-audit-editors-contractors-agencies.md",
+      "slug": "wordpress-user-roles-audit-editors-contractors-agencies",
+      "title": "WordPress user roles audit for sites run by editors and agencies",
+      "date": "2026-12-09",
+      "category": "WordPress",
+      "excerpt": "When editors, contractors and agencies all log in to one WordPress site, admin access spreads and nobody can say who can do what. Here are the signs your roles need an audit, and how I tighten them without blocking work."
+    },
+    {
       "file": "choosing-payment-gateway-cross-border-woocommerce-store.md",
       "slug": "choosing-payment-gateway-cross-border-woocommerce-store",
       "title": "Choosing a payment gateway for a cross-border WooCommerce store",
