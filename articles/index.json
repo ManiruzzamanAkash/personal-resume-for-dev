@@ -2,6 +2,14 @@
   "_comment": "Source of truth for the blog index. Each entry is { file, slug, title, date, category, excerpt } so the SEO engine and sitemap can reflect content without parsing every .md. Plain-string entries are still accepted for back-compat.",
   "articles": [
     {
+      "file": "signs-laravel-app-outgrown-first-server-setup.md",
+      "slug": "signs-laravel-app-outgrown-first-server-setup",
+      "title": "Signs your Laravel app has outgrown its first server setup",
+      "date": "2026-12-10",
+      "category": "DevOps & Cloud",
+      "excerpt": "A Laravel app that launched on one server starts to show strain long before it goes down: slow pages during imports, risky deploys, files that only exist on one disk. Here are the signs, and the order I fix them in."
+    },
+    {
       "file": "wordpress-user-roles-audit-editors-contractors-agencies.md",
       "slug": "wordpress-user-roles-audit-editors-contractors-agencies",
       "title": "WordPress user roles audit for sites run by editors and agencies",
