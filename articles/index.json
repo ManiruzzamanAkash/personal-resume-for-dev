@@ -2,6 +2,14 @@
   "_comment": "Source of truth for the blog index. Each entry is { file, slug, title, date, category, excerpt } so the SEO engine and sitemap can reflect content without parsing every .md. Plain-string entries are still accepted for back-compat.",
   "articles": [
     {
+      "file": "onboarding-engineer-plugin-codebase-two-weeks.md",
+      "slug": "onboarding-engineer-plugin-codebase-two-weeks",
+      "title": "Onboarding a new engineer onto a plugin codebase in two weeks",
+      "date": "2026-12-11",
+      "category": "Career",
+      "excerpt": "New hires on a WordPress plugin team often spend a month reading code before they ship anything. Here is the two-week onboarding path I use: a working local setup on day one, a real merged fix in week one, and a map of the plugin's public contract."
+    },
+    {
       "file": "signs-laravel-app-outgrown-first-server-setup.md",
       "slug": "signs-laravel-app-outgrown-first-server-setup",
       "title": "Signs your Laravel app has outgrown its first server setup",

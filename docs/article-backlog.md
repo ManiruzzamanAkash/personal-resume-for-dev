@@ -14,7 +14,6 @@ Format: `- [ ] Working title — format — category — main reader`
 
 ## Queue
 
-- [ ] Onboarding a new engineer onto a plugin codebase in two weeks — career / leadership — Career — hiring managers
 - [ ] Laravel Sanctum tokens for mobile apps: scopes, expiry and revocation done properly — deep-dive — Laravel — engineers
 - [ ] Livewire or React for a Laravel admin panel: how I choose — decision guide — Laravel — founders
 - [ ] Signs your WooCommerce store's database needs attention before Black Friday — problem audit — WooCommerce — store owners
@@ -62,3 +61,4 @@ Format: `- [ ] Working title — format — category — main reader`
 - [x] Choosing a payment gateway for a cross-border WooCommerce store → /article/choosing-payment-gateway-cross-border-woocommerce-store/ (2026-12-08)
 - [x] WordPress user roles audit for sites run by editors and agencies → /article/wordpress-user-roles-audit-editors-contractors-agencies/ (2026-12-09)
 - [x] Signs your Laravel app has outgrown its first server setup → /article/signs-laravel-app-outgrown-first-server-setup/ (2026-12-10)
+- [x] Onboarding a new engineer onto a plugin codebase in two weeks → /article/onboarding-engineer-plugin-codebase-two-weeks/ (2026-12-11)
