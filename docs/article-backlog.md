@@ -14,11 +14,15 @@ Format: `- [ ] Working title — format — category — main reader`
 
 ## Queue
 
-- [ ] Laravel Sanctum tokens for mobile apps: scopes, expiry and revocation done properly — deep-dive — Laravel — engineers
 - [ ] Livewire or React for a Laravel admin panel: how I choose — decision guide — Laravel — founders
 - [ ] Signs your WooCommerce store's database needs attention before Black Friday — problem audit — WooCommerce — store owners
 - [ ] How a WordPress plugin should be shaped to survive five years of releases — architecture teardown — Architecture — hiring managers
 - [ ] Mentoring a junior engineer through their first production incident — career / leadership — Career — hiring managers
+- [ ] WooCommerce refunds and partial refunds that reconcile with the gateway — deep-dive — WooCommerce — engineers
+- [ ] Hiring your first in-house engineer after years of freelancers — decision guide — Career — founders
+- [ ] Signs your React admin needs a state management rethink — problem audit — React & Frontend — agencies
+- [ ] Shaping a Laravel monolith's modules before you split anything out — architecture teardown — Architecture — hiring managers
+- [ ] Evaluating an AI coding assistant's pull requests: what I review differently — career / leadership — AI Engineering — hiring managers
 
 ## Done
 
@@ -62,3 +66,4 @@ Format: `- [ ] Working title — format — category — main reader`
 - [x] WordPress user roles audit for sites run by editors and agencies → /article/wordpress-user-roles-audit-editors-contractors-agencies/ (2026-12-09)
 - [x] Signs your Laravel app has outgrown its first server setup → /article/signs-laravel-app-outgrown-first-server-setup/ (2026-12-10)
 - [x] Onboarding a new engineer onto a plugin codebase in two weeks → /article/onboarding-engineer-plugin-codebase-two-weeks/ (2026-12-11)
+- [x] Laravel Sanctum mobile tokens: abilities, expiry and revocation → /article/laravel-sanctum-mobile-tokens-abilities-expiry-revocation/ (2026-12-12)

@@ -2,6 +2,14 @@
   "_comment": "Source of truth for the blog index. Each entry is { file, slug, title, date, category, excerpt } so the SEO engine and sitemap can reflect content without parsing every .md. Plain-string entries are still accepted for back-compat.",
   "articles": [
     {
+      "file": "laravel-sanctum-mobile-tokens-abilities-expiry-revocation.md",
+      "slug": "laravel-sanctum-mobile-tokens-abilities-expiry-revocation",
+      "title": "Laravel Sanctum mobile tokens: abilities, expiry and revocation",
+      "date": "2026-12-12",
+      "category": "Laravel",
+      "excerpt": "By default a Sanctum token never expires and can do anything its user can. Here is how I issue mobile app tokens per device, scope them with abilities, give them a lifetime, and revoke them on logout, password change and lost phones."
+    },
+    {
       "file": "onboarding-engineer-plugin-codebase-two-weeks.md",
       "slug": "onboarding-engineer-plugin-codebase-two-weeks",
       "title": "Onboarding a new engineer onto a plugin codebase in two weeks",
