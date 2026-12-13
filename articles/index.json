@@ -2,6 +2,14 @@
   "_comment": "Source of truth for the blog index. Each entry is { file, slug, title, date, category, excerpt } so the SEO engine and sitemap can reflect content without parsing every .md. Plain-string entries are still accepted for back-compat.",
   "articles": [
     {
+      "file": "livewire-or-react-laravel-admin-panel-how-i-choose.md",
+      "slug": "livewire-or-react-laravel-admin-panel-how-i-choose",
+      "title": "Livewire or React for a Laravel admin panel: how I choose",
+      "date": "2026-12-13",
+      "category": "Laravel",
+      "excerpt": "Picking Livewire or React for a Laravel admin decides who you can hire, how fast you ship forms and tables, and how much API you maintain. Here is how I choose, where Inertia fits, and when I mix them."
+    },
+    {
       "file": "laravel-sanctum-mobile-tokens-abilities-expiry-revocation.md",
       "slug": "laravel-sanctum-mobile-tokens-abilities-expiry-revocation",
       "title": "Laravel Sanctum mobile tokens: abilities, expiry and revocation",
