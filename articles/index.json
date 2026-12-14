@@ -2,6 +2,14 @@
   "_comment": "Source of truth for the blog index. Each entry is { file, slug, title, date, category, excerpt } so the SEO engine and sitemap can reflect content without parsing every .md. Plain-string entries are still accepted for back-compat.",
   "articles": [
     {
+      "file": "wordpress-plugin-architecture-five-years-of-releases.md",
+      "slug": "wordpress-plugin-architecture-five-years-of-releases",
+      "title": "Shaping a WordPress plugin to survive five years of releases",
+      "date": "2026-12-14",
+      "category": "Architecture",
+      "excerpt": "Most plugins are built for release one, then fight their own past for years. Here is how I shape a WordPress plugin so it can keep shipping: a small public contract, staged deprecations, versioned migrations and isolated dependencies."
+    },
+    {
       "file": "livewire-or-react-laravel-admin-panel-how-i-choose.md",
       "slug": "livewire-or-react-laravel-admin-panel-how-i-choose",
       "title": "Livewire or React for a Laravel admin panel: how I choose",
