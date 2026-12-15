@@ -14,7 +14,6 @@ Format: `- [ ] Working title — format — category — main reader`
 
 ## Queue
 
-- [ ] Signs your WooCommerce store's database needs attention before Black Friday — problem audit — WooCommerce — store owners
 - [ ] Mentoring a junior engineer through their first production incident — career / leadership — Career — hiring managers
 - [ ] WooCommerce refunds and partial refunds that reconcile with the gateway — deep-dive — WooCommerce — engineers
 - [ ] Hiring your first in-house engineer after years of freelancers — decision guide — Career — founders
@@ -67,3 +66,4 @@ Format: `- [ ] Working title — format — category — main reader`
 - [x] Laravel Sanctum mobile tokens: abilities, expiry and revocation → /article/laravel-sanctum-mobile-tokens-abilities-expiry-revocation/ (2026-12-12)
 - [x] Livewire or React for a Laravel admin panel: how I choose → /article/livewire-or-react-laravel-admin-panel-how-i-choose/ (2026-12-13)
 - [x] Shaping a WordPress plugin to survive five years of releases → /article/wordpress-plugin-architecture-five-years-of-releases/ (2026-12-14)
+- [x] Signs your WooCommerce database needs attention before a big sale → /article/woocommerce-database-needs-attention-before-big-sale/ (2026-12-15)

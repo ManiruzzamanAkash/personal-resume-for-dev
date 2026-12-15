@@ -2,6 +2,14 @@
   "_comment": "Source of truth for the blog index. Each entry is { file, slug, title, date, category, excerpt } so the SEO engine and sitemap can reflect content without parsing every .md. Plain-string entries are still accepted for back-compat.",
   "articles": [
     {
+      "file": "woocommerce-database-needs-attention-before-big-sale.md",
+      "slug": "woocommerce-database-needs-attention-before-big-sale",
+      "title": "Signs your WooCommerce database needs attention before a big sale",
+      "date": "2026-12-15",
+      "category": "WooCommerce",
+      "excerpt": "A WooCommerce database that copes on a normal Tuesday can fold under a sale's traffic. Here are the signs it needs work before your next big sale, the queries I run to check them, and what is safe to fix with a deadline close."
+    },
+    {
       "file": "wordpress-plugin-architecture-five-years-of-releases.md",
       "slug": "wordpress-plugin-architecture-five-years-of-releases",
       "title": "Shaping a WordPress plugin to survive five years of releases",
