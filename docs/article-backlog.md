@@ -14,7 +14,6 @@ Format: `- [ ] Working title — format — category — main reader`
 
 ## Queue
 
-- [ ] Mentoring a junior engineer through their first production incident — career / leadership — Career — hiring managers
 - [ ] WooCommerce refunds and partial refunds that reconcile with the gateway — deep-dive — WooCommerce — engineers
 - [ ] Hiring your first in-house engineer after years of freelancers — decision guide — Career — founders
 - [ ] Signs your React admin needs a state management rethink — problem audit — React & Frontend — agencies
@@ -67,3 +66,4 @@ Format: `- [ ] Working title — format — category — main reader`
 - [x] Livewire or React for a Laravel admin panel: how I choose → /article/livewire-or-react-laravel-admin-panel-how-i-choose/ (2026-12-13)
 - [x] Shaping a WordPress plugin to survive five years of releases → /article/wordpress-plugin-architecture-five-years-of-releases/ (2026-12-14)
 - [x] Signs your WooCommerce database needs attention before a big sale → /article/woocommerce-database-needs-attention-before-big-sale/ (2026-12-15)
+- [x] Mentoring a junior engineer through their first production incident → /article/mentoring-junior-engineer-first-production-incident/ (2026-12-16)

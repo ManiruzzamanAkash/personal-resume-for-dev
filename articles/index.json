@@ -2,6 +2,14 @@
   "_comment": "Source of truth for the blog index. Each entry is { file, slug, title, date, category, excerpt } so the SEO engine and sitemap can reflect content without parsing every .md. Plain-string entries are still accepted for back-compat.",
   "articles": [
     {
+      "file": "mentoring-junior-engineer-first-production-incident.md",
+      "slug": "mentoring-junior-engineer-first-production-incident",
+      "title": "Mentoring a junior engineer through their first production incident",
+      "date": "2026-12-16",
+      "category": "Career",
+      "excerpt": "A junior engineer's first production incident either teaches them to debug calmly under pressure or teaches them to hide mistakes. Here is how I mentor someone through it: roles, the first hour, the fix and the review afterwards."
+    },
+    {
       "file": "woocommerce-database-needs-attention-before-big-sale.md",
       "slug": "woocommerce-database-needs-attention-before-big-sale",
       "title": "Signs your WooCommerce database needs attention before a big sale",
