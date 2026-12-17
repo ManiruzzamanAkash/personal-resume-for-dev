@@ -14,11 +14,15 @@ Format: `- [ ] Working title — format — category — main reader`
 
 ## Queue
 
-- [ ] WooCommerce refunds and partial refunds that reconcile with the gateway — deep-dive — WooCommerce — engineers
 - [ ] Hiring your first in-house engineer after years of freelancers — decision guide — Career — founders
 - [ ] Signs your React admin needs a state management rethink — problem audit — React & Frontend — agencies
 - [ ] Shaping a Laravel monolith's modules before you split anything out — architecture teardown — Architecture — hiring managers
 - [ ] Evaluating an AI coding assistant's pull requests: what I review differently — career / leadership — AI Engineering — hiring managers
+- [ ] Signs your WordPress site's cron and scheduled actions are failing quietly — problem audit — WordPress — agencies
+- [ ] Docker in local development for a WordPress agency team: what to standardize — architecture teardown — DevOps & Cloud — agencies
+- [ ] Saying no to a feature request without losing the client — career / leadership — Career — hiring managers
+- [ ] Laravel queue job failures: retries, backoff and the dead-letter table — deep-dive — Laravel — engineers
+- [ ] Building an AI support assistant for a WooCommerce store: build, buy, or skip — decision guide — AI Engineering — founders
 
 ## Done
 
@@ -67,3 +71,4 @@ Format: `- [ ] Working title — format — category — main reader`
 - [x] Shaping a WordPress plugin to survive five years of releases → /article/wordpress-plugin-architecture-five-years-of-releases/ (2026-12-14)
 - [x] Signs your WooCommerce database needs attention before a big sale → /article/woocommerce-database-needs-attention-before-big-sale/ (2026-12-15)
 - [x] Mentoring a junior engineer through their first production incident → /article/mentoring-junior-engineer-first-production-incident/ (2026-12-16)
+- [x] WooCommerce refunds that reconcile with the payment gateway → /article/woocommerce-refunds-reconcile-with-payment-gateway/ (2026-12-17)

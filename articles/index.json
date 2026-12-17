@@ -2,6 +2,14 @@
   "_comment": "Source of truth for the blog index. Each entry is { file, slug, title, date, category, excerpt } so the SEO engine and sitemap can reflect content without parsing every .md. Plain-string entries are still accepted for back-compat.",
   "articles": [
     {
+      "file": "woocommerce-refunds-reconcile-with-payment-gateway.md",
+      "slug": "woocommerce-refunds-reconcile-with-payment-gateway",
+      "title": "WooCommerce refunds that reconcile with the payment gateway",
+      "date": "2026-12-17",
+      "category": "WooCommerce",
+      "excerpt": "When WooCommerce's refund totals don't match the gateway, finance loses days every month. Here is how I build full and partial refunds so both records agree: honest gateway calls, stored refund IDs, line items and a nightly check."
+    },
+    {
       "file": "mentoring-junior-engineer-first-production-incident.md",
       "slug": "mentoring-junior-engineer-first-production-incident",
       "title": "Mentoring a junior engineer through their first production incident",
