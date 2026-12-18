@@ -2,6 +2,14 @@
   "_comment": "Source of truth for the blog index. Each entry is { file, slug, title, date, category, excerpt } so the SEO engine and sitemap can reflect content without parsing every .md. Plain-string entries are still accepted for back-compat.",
   "articles": [
     {
+      "file": "hiring-first-in-house-engineer-after-freelancers.md",
+      "slug": "hiring-first-in-house-engineer-after-freelancers",
+      "title": "Hiring your first in-house engineer after years of freelancers",
+      "date": "2026-12-18",
+      "category": "Career",
+      "excerpt": "After years of freelancers, most founders hire their first in-house engineer too late or for the wrong job. Here is how I decide when it is time, who to hire first, and how to hand over a codebase nobody fully owns."
+    },
+    {
       "file": "woocommerce-refunds-reconcile-with-payment-gateway.md",
       "slug": "woocommerce-refunds-reconcile-with-payment-gateway",
       "title": "WooCommerce refunds that reconcile with the payment gateway",

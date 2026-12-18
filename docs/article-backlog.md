@@ -14,7 +14,6 @@ Format: `- [ ] Working title — format — category — main reader`
 
 ## Queue
 
-- [ ] Hiring your first in-house engineer after years of freelancers — decision guide — Career — founders
 - [ ] Signs your React admin needs a state management rethink — problem audit — React & Frontend — agencies
 - [ ] Shaping a Laravel monolith's modules before you split anything out — architecture teardown — Architecture — hiring managers
 - [ ] Evaluating an AI coding assistant's pull requests: what I review differently — career / leadership — AI Engineering — hiring managers
@@ -72,3 +71,4 @@ Format: `- [ ] Working title — format — category — main reader`
 - [x] Signs your WooCommerce database needs attention before a big sale → /article/woocommerce-database-needs-attention-before-big-sale/ (2026-12-15)
 - [x] Mentoring a junior engineer through their first production incident → /article/mentoring-junior-engineer-first-production-incident/ (2026-12-16)
 - [x] WooCommerce refunds that reconcile with the payment gateway → /article/woocommerce-refunds-reconcile-with-payment-gateway/ (2026-12-17)
+- [x] Hiring your first in-house engineer after years of freelancers → /article/hiring-first-in-house-engineer-after-freelancers/ (2026-12-18)
