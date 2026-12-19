@@ -2,6 +2,14 @@
   "_comment": "Source of truth for the blog index. Each entry is { file, slug, title, date, category, excerpt } so the SEO engine and sitemap can reflect content without parsing every .md. Plain-string entries are still accepted for back-compat.",
   "articles": [
     {
+      "file": "signs-react-admin-needs-state-management-rethink.md",
+      "slug": "signs-react-admin-needs-state-management-rethink",
+      "title": "Signs your React admin needs a state management rethink",
+      "date": "2026-12-19",
+      "category": "React & Frontend",
+      "excerpt": "When a React admin shows stale data, loses filters on refresh and needs four files changed for one field, the state layer is the cause. Here are the signs I look for, how I sort state into kinds, and how to fix it without a rewrite."
+    },
+    {
       "file": "hiring-first-in-house-engineer-after-freelancers.md",
       "slug": "hiring-first-in-house-engineer-after-freelancers",
       "title": "Hiring your first in-house engineer after years of freelancers",
