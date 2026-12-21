@@ -14,7 +14,6 @@ Format: `- [ ] Working title — format — category — main reader`
 
 ## Queue
 
-- [ ] Evaluating an AI coding assistant's pull requests: what I review differently — career / leadership — AI Engineering — hiring managers
 - [ ] Signs your WordPress site's cron and scheduled actions are failing quietly — problem audit — WordPress — agencies
 - [ ] Docker in local development for a WordPress agency team: what to standardize — architecture teardown — DevOps & Cloud — agencies
 - [ ] Saying no to a feature request without losing the client — career / leadership — Career — hiring managers
@@ -72,3 +71,4 @@ Format: `- [ ] Working title — format — category — main reader`
 - [x] Hiring your first in-house engineer after years of freelancers → /article/hiring-first-in-house-engineer-after-freelancers/ (2026-12-18)
 - [x] Signs your React admin needs a state management rethink → /article/signs-react-admin-needs-state-management-rethink/ (2026-12-19)
 - [x] Shaping a Laravel monolith's modules before you split anything out → /article/shaping-laravel-monolith-modules-before-splitting-out/ (2026-12-20)
+- [x] Reviewing AI-written pull requests: what I check differently → /article/reviewing-ai-written-pull-requests-what-i-check-differently/ (2026-12-21)

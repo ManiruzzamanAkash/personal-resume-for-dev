@@ -2,6 +2,14 @@
   "_comment": "Source of truth for the blog index. Each entry is { file, slug, title, date, category, excerpt } so the SEO engine and sitemap can reflect content without parsing every .md. Plain-string entries are still accepted for back-compat.",
   "articles": [
     {
+      "file": "reviewing-ai-written-pull-requests-what-i-check-differently.md",
+      "slug": "reviewing-ai-written-pull-requests-what-i-check-differently",
+      "title": "Reviewing AI-written pull requests: what I check differently",
+      "date": "2026-12-21",
+      "category": "AI Engineering",
+      "excerpt": "AI coding assistants write pull requests that look finished and pass CI, which is exactly why they slip bugs past review. Here is what I check differently on AI-written code, and how a team keeps a human accountable for every merge."
+    },
+    {
       "file": "shaping-laravel-monolith-modules-before-splitting-out.md",
       "slug": "shaping-laravel-monolith-modules-before-splitting-out",
       "title": "Shaping a Laravel monolith's modules before you split anything out",
