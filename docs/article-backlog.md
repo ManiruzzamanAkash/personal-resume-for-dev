@@ -14,11 +14,15 @@ Format: `- [ ] Working title — format — category — main reader`
 
 ## Queue
 
-- [ ] Signs your WordPress site's cron and scheduled actions are failing quietly — problem audit — WordPress — agencies
 - [ ] Docker in local development for a WordPress agency team: what to standardize — architecture teardown — DevOps & Cloud — agencies
 - [ ] Saying no to a feature request without losing the client — career / leadership — Career — hiring managers
 - [ ] Laravel queue job failures: retries, backoff and the dead-letter table — deep-dive — Laravel — engineers
 - [ ] Building an AI support assistant for a WooCommerce store: build, buy, or skip — decision guide — AI Engineering — founders
+- [ ] WooCommerce stock that oversells in a flash sale: reservations and locking — deep-dive — WooCommerce — engineers
+- [ ] A small eval set that catches LLM feature regressions before users do — deep-dive — AI Engineering — engineers
+- [ ] Writing a blameless postmortem a client will actually read — career / leadership — Career — hiring managers
+- [ ] Managed or self-hosted WordPress hosting for an agency's client sites — decision guide — DevOps & Cloud — agencies
+- [ ] Signs your Laravel migrations have become a deploy risk — problem audit — Laravel — engineers
 
 ## Done
 
@@ -72,3 +76,4 @@ Format: `- [ ] Working title — format — category — main reader`
 - [x] Signs your React admin needs a state management rethink → /article/signs-react-admin-needs-state-management-rethink/ (2026-12-19)
 - [x] Shaping a Laravel monolith's modules before you split anything out → /article/shaping-laravel-monolith-modules-before-splitting-out/ (2026-12-20)
 - [x] Reviewing AI-written pull requests: what I check differently → /article/reviewing-ai-written-pull-requests-what-i-check-differently/ (2026-12-21)
+- [x] Signs your WordPress cron and scheduled actions are failing quietly → /article/signs-wordpress-cron-scheduled-actions-failing-quietly/ (2026-12-22)

@@ -2,6 +2,14 @@
   "_comment": "Source of truth for the blog index. Each entry is { file, slug, title, date, category, excerpt } so the SEO engine and sitemap can reflect content without parsing every .md. Plain-string entries are still accepted for back-compat.",
   "articles": [
     {
+      "file": "signs-wordpress-cron-scheduled-actions-failing-quietly.md",
+      "slug": "signs-wordpress-cron-scheduled-actions-failing-quietly",
+      "title": "Signs your WordPress cron and scheduled actions are failing quietly",
+      "date": "2026-12-22",
+      "category": "WordPress",
+      "excerpt": "When WP-Cron stops running, scheduled posts miss, emails stall and renewals wait, and nothing shows an error. Here are the signs I look for, the commands I run to confirm them, and how I set up cron so it fails loudly."
+    },
+    {
       "file": "reviewing-ai-written-pull-requests-what-i-check-differently.md",
       "slug": "reviewing-ai-written-pull-requests-what-i-check-differently",
       "title": "Reviewing AI-written pull requests: what I check differently",
