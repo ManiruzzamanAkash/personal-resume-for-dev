@@ -2,6 +2,14 @@
   "_comment": "Source of truth for the blog index. Each entry is { file, slug, title, date, category, excerpt } so the SEO engine and sitemap can reflect content without parsing every .md. Plain-string entries are still accepted for back-compat.",
   "articles": [
     {
+      "file": "standardizing-docker-local-dev-wordpress-agency-team.md",
+      "slug": "standardizing-docker-local-dev-wordpress-agency-team",
+      "title": "Standardizing Docker local dev for a WordPress agency team",
+      "date": "2026-12-23",
+      "category": "DevOps & Cloud",
+      "excerpt": "When every developer runs client sites differently, onboarding takes days and bugs reach production first. Here is what I standardize in a WordPress agency's Docker setup, how I keep client data safe, and when Docker is the wrong call."
+    },
+    {
       "file": "signs-wordpress-cron-scheduled-actions-failing-quietly.md",
       "slug": "signs-wordpress-cron-scheduled-actions-failing-quietly",
       "title": "Signs your WordPress cron and scheduled actions are failing quietly",
