@@ -2,6 +2,14 @@
   "_comment": "Source of truth for the blog index. Each entry is { file, slug, title, date, category, excerpt } so the SEO engine and sitemap can reflect content without parsing every .md. Plain-string entries are still accepted for back-compat.",
   "articles": [
     {
+      "file": "saying-no-to-feature-request-without-losing-client.md",
+      "slug": "saying-no-to-feature-request-without-losing-client",
+      "title": "Saying no to a feature request without losing the client",
+      "date": "2026-12-24",
+      "category": "Career",
+      "excerpt": "Saying yes to every feature request feels like good service until the product slows down, the budget runs out and the client stops trusting estimates. Here is how I say no, or not yet, and keep the relationship stronger for it."
+    },
+    {
       "file": "standardizing-docker-local-dev-wordpress-agency-team.md",
       "slug": "standardizing-docker-local-dev-wordpress-agency-team",
       "title": "Standardizing Docker local dev for a WordPress agency team",

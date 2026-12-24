@@ -14,7 +14,6 @@ Format: `- [ ] Working title — format — category — main reader`
 
 ## Queue
 
-- [ ] Saying no to a feature request without losing the client — career / leadership — Career — hiring managers
 - [ ] Laravel queue job failures: retries, backoff and the dead-letter table — deep-dive — Laravel — engineers
 - [ ] Building an AI support assistant for a WooCommerce store: build, buy, or skip — decision guide — AI Engineering — founders
 - [ ] WooCommerce stock that oversells in a flash sale: reservations and locking — deep-dive — WooCommerce — engineers
@@ -77,3 +76,4 @@ Format: `- [ ] Working title — format — category — main reader`
 - [x] Reviewing AI-written pull requests: what I check differently → /article/reviewing-ai-written-pull-requests-what-i-check-differently/ (2026-12-21)
 - [x] Signs your WordPress cron and scheduled actions are failing quietly → /article/signs-wordpress-cron-scheduled-actions-failing-quietly/ (2026-12-22)
 - [x] Standardizing Docker local dev for a WordPress agency team → /article/standardizing-docker-local-dev-wordpress-agency-team/ (2026-12-23)
+- [x] Saying no to a feature request without losing the client → /article/saying-no-to-feature-request-without-losing-client/ (2026-12-24)
