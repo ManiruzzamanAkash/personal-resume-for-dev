@@ -2,6 +2,14 @@
   "_comment": "Source of truth for the blog index. Each entry is { file, slug, title, date, category, excerpt } so the SEO engine and sitemap can reflect content without parsing every .md. Plain-string entries are still accepted for back-compat.",
   "articles": [
     {
+      "file": "laravel-queue-job-failures-retries-backoff-dead-letter-table.md",
+      "slug": "laravel-queue-job-failures-retries-backoff-dead-letter-table",
+      "title": "Laravel queue failures: retries, backoff and the dead-letter table",
+      "date": "2026-12-25",
+      "category": "Laravel",
+      "excerpt": "Laravel's queue defaults retry too fast, give up too quietly and hide failures in a table nobody reads. Here is how I sort failures by kind, set tries, backoff and timeouts on purpose, and run failed_jobs as a real dead-letter queue."
+    },
+    {
       "file": "saying-no-to-feature-request-without-losing-client.md",
       "slug": "saying-no-to-feature-request-without-losing-client",
       "title": "Saying no to a feature request without losing the client",
