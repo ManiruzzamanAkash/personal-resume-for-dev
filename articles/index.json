@@ -2,6 +2,14 @@
   "_comment": "Source of truth for the blog index. Each entry is { file, slug, title, date, category, excerpt } so the SEO engine and sitemap can reflect content without parsing every .md. Plain-string entries are still accepted for back-compat.",
   "articles": [
     {
+      "file": "ai-support-assistant-woocommerce-store-build-buy-or-skip.md",
+      "slug": "ai-support-assistant-woocommerce-store-build-buy-or-skip",
+      "title": "AI support assistant for a WooCommerce store: build, buy or skip",
+      "date": "2026-12-26",
+      "category": "AI Engineering",
+      "excerpt": "Most WooCommerce stores asking for an AI support assistant need a sorted inbox first, not a chatbot. Here is how I decide between building one, buying one from a helpdesk vendor, or skipping it, and what each path costs later."
+    },
+    {
       "file": "laravel-queue-job-failures-retries-backoff-dead-letter-table.md",
       "slug": "laravel-queue-job-failures-retries-backoff-dead-letter-table",
       "title": "Laravel queue failures: retries, backoff and the dead-letter table",

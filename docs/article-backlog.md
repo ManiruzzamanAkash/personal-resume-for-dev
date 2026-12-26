@@ -14,7 +14,6 @@ Format: `- [ ] Working title — format — category — main reader`
 
 ## Queue
 
-- [ ] Building an AI support assistant for a WooCommerce store: build, buy, or skip — decision guide — AI Engineering — founders
 - [ ] WooCommerce stock that oversells in a flash sale: reservations and locking — deep-dive — WooCommerce — engineers
 - [ ] A small eval set that catches LLM feature regressions before users do — deep-dive — AI Engineering — engineers
 - [ ] Writing a blameless postmortem a client will actually read — career / leadership — Career — hiring managers
@@ -77,3 +76,4 @@ Format: `- [ ] Working title — format — category — main reader`
 - [x] Standardizing Docker local dev for a WordPress agency team → /article/standardizing-docker-local-dev-wordpress-agency-team/ (2026-12-23)
 - [x] Saying no to a feature request without losing the client → /article/saying-no-to-feature-request-without-losing-client/ (2026-12-24)
 - [x] Laravel queue failures: retries, backoff and the dead-letter table → /article/laravel-queue-job-failures-retries-backoff-dead-letter-table/ (2026-12-25)
+- [x] AI support assistant for a WooCommerce store: build, buy or skip → /article/ai-support-assistant-woocommerce-store-build-buy-or-skip/ (2026-12-26)
