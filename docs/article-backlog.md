@@ -14,11 +14,15 @@ Format: `- [ ] Working title — format — category — main reader`
 
 ## Queue
 
-- [ ] WooCommerce stock that oversells in a flash sale: reservations and locking — deep-dive — WooCommerce — engineers
 - [ ] A small eval set that catches LLM feature regressions before users do — deep-dive — AI Engineering — engineers
 - [ ] Writing a blameless postmortem a client will actually read — career / leadership — Career — hiring managers
 - [ ] Managed or self-hosted WordPress hosting for an agency's client sites — decision guide — DevOps & Cloud — agencies
 - [ ] Signs your Laravel migrations have become a deploy risk — problem audit — Laravel — engineers
+- [ ] Raising a WordPress plugin's minimum PHP version without stranding users — deep-dive — WordPress — engineers
+- [ ] Writing a handover document when you leave a client project — career / leadership — Career — agencies
+- [ ] Next.js or WordPress for a content-heavy marketing site: how I decide — decision guide — React & Frontend — founders
+- [ ] Shaping an audit log for a Laravel admin that compliance will accept — architecture teardown — Architecture — hiring managers
+- [ ] Zero-downtime deploys for a WordPress site on a single server — deep-dive — DevOps & Cloud — agencies
 
 ## Done
 
@@ -77,3 +81,4 @@ Format: `- [ ] Working title — format — category — main reader`
 - [x] Saying no to a feature request without losing the client → /article/saying-no-to-feature-request-without-losing-client/ (2026-12-24)
 - [x] Laravel queue failures: retries, backoff and the dead-letter table → /article/laravel-queue-job-failures-retries-backoff-dead-letter-table/ (2026-12-25)
 - [x] AI support assistant for a WooCommerce store: build, buy or skip → /article/ai-support-assistant-woocommerce-store-build-buy-or-skip/ (2026-12-26)
+- [x] Why WooCommerce oversells in a flash sale, and how to stop it → /article/woocommerce-overselling-flash-sale-stock-reservations-locking/ (2026-12-27)

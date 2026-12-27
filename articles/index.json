@@ -2,6 +2,14 @@
   "_comment": "Source of truth for the blog index. Each entry is { file, slug, title, date, category, excerpt } so the SEO engine and sitemap can reflect content without parsing every .md. Plain-string entries are still accepted for back-compat.",
   "articles": [
     {
+      "file": "woocommerce-overselling-flash-sale-stock-reservations-locking.md",
+      "slug": "woocommerce-overselling-flash-sale-stock-reservations-locking",
+      "title": "Why WooCommerce oversells in a flash sale, and how to stop it",
+      "date": "2026-12-27",
+      "category": "WooCommerce",
+      "excerpt": "WooCommerce already reserves stock at checkout, yet stores still oversell when a sale gets busy. Here is where overselling really comes from, how WooCommerce's reservations and stock updates work, and the guards I add around them."
+    },
+    {
       "file": "ai-support-assistant-woocommerce-store-build-buy-or-skip.md",
       "slug": "ai-support-assistant-woocommerce-store-build-buy-or-skip",
       "title": "AI support assistant for a WooCommerce store: build, buy or skip",
