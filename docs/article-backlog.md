@@ -14,7 +14,6 @@ Format: `- [ ] Working title — format — category — main reader`
 
 ## Queue
 
-- [ ] Writing a blameless postmortem a client will actually read — career / leadership — Career — hiring managers
 - [ ] Managed or self-hosted WordPress hosting for an agency's client sites — decision guide — DevOps & Cloud — agencies
 - [ ] Signs your Laravel migrations have become a deploy risk — problem audit — Laravel — engineers
 - [ ] Raising a WordPress plugin's minimum PHP version without stranding users — deep-dive — WordPress — engineers
@@ -82,3 +81,4 @@ Format: `- [ ] Working title — format — category — main reader`
 - [x] AI support assistant for a WooCommerce store: build, buy or skip → /article/ai-support-assistant-woocommerce-store-build-buy-or-skip/ (2026-12-26)
 - [x] Why WooCommerce oversells in a flash sale, and how to stop it → /article/woocommerce-overselling-flash-sale-stock-reservations-locking/ (2026-12-27)
 - [x] A small eval set that catches LLM feature regressions early → /article/small-eval-set-catch-llm-feature-regressions/ (2026-12-28)
+- [x] Writing a blameless postmortem a client will actually read → /article/blameless-postmortem-client-will-read/ (2026-12-29)

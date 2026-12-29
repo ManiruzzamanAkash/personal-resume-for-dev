@@ -2,6 +2,14 @@
   "_comment": "Source of truth for the blog index. Each entry is { file, slug, title, date, category, excerpt } so the SEO engine and sitemap can reflect content without parsing every .md. Plain-string entries are still accepted for back-compat.",
   "articles": [
     {
+      "file": "blameless-postmortem-client-will-read.md",
+      "slug": "blameless-postmortem-client-will-read",
+      "title": "Writing a blameless postmortem a client will actually read",
+      "date": "2026-12-29",
+      "category": "Career",
+      "excerpt": "Most incident write-ups sent to clients are either engineering notes they can't read or vague apologies they can't trust. Here is the shape I use: impact first, plain-language cause, owned fixes with dates, and nothing guessed."
+    },
+    {
       "file": "small-eval-set-catch-llm-feature-regressions.md",
       "slug": "small-eval-set-catch-llm-feature-regressions",
       "title": "A small eval set that catches LLM feature regressions early",
