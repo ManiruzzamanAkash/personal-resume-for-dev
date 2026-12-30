@@ -2,6 +2,14 @@
   "_comment": "Source of truth for the blog index. Each entry is { file, slug, title, date, category, excerpt } so the SEO engine and sitemap can reflect content without parsing every .md. Plain-string entries are still accepted for back-compat.",
   "articles": [
     {
+      "file": "managed-vs-self-hosted-wordpress-hosting-agency-client-sites.md",
+      "slug": "managed-vs-self-hosted-wordpress-hosting-agency-client-sites",
+      "title": "Managed or self-hosted WordPress hosting for agency client sites",
+      "date": "2026-12-30",
+      "category": "DevOps & Cloud",
+      "excerpt": "Agencies often pick hosting on price per site and then pay for it in support hours, security patching and 2 a.m. outages. Here is how I decide between managed WordPress hosting and servers you run yourself, site by site."
+    },
+    {
       "file": "blameless-postmortem-client-will-read.md",
       "slug": "blameless-postmortem-client-will-read",
       "title": "Writing a blameless postmortem a client will actually read",

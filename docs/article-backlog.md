@@ -14,7 +14,6 @@ Format: `- [ ] Working title — format — category — main reader`
 
 ## Queue
 
-- [ ] Managed or self-hosted WordPress hosting for an agency's client sites — decision guide — DevOps & Cloud — agencies
 - [ ] Signs your Laravel migrations have become a deploy risk — problem audit — Laravel — engineers
 - [ ] Raising a WordPress plugin's minimum PHP version without stranding users — deep-dive — WordPress — engineers
 - [ ] Writing a handover document when you leave a client project — career / leadership — Career — agencies
@@ -82,3 +81,4 @@ Format: `- [ ] Working title — format — category — main reader`
 - [x] Why WooCommerce oversells in a flash sale, and how to stop it → /article/woocommerce-overselling-flash-sale-stock-reservations-locking/ (2026-12-27)
 - [x] A small eval set that catches LLM feature regressions early → /article/small-eval-set-catch-llm-feature-regressions/ (2026-12-28)
 - [x] Writing a blameless postmortem a client will actually read → /article/blameless-postmortem-client-will-read/ (2026-12-29)
+- [x] Managed or self-hosted WordPress hosting for agency client sites → /article/managed-vs-self-hosted-wordpress-hosting-agency-client-sites/ (2026-12-30)
