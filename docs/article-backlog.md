@@ -14,7 +14,6 @@ Format: `- [ ] Working title — format — category — main reader`
 
 ## Queue
 
-- [ ] Signs your Laravel migrations have become a deploy risk — problem audit — Laravel — engineers
 - [ ] Raising a WordPress plugin's minimum PHP version without stranding users — deep-dive — WordPress — engineers
 - [ ] Writing a handover document when you leave a client project — career / leadership — Career — agencies
 - [ ] Next.js or WordPress for a content-heavy marketing site: how I decide — decision guide — React & Frontend — founders
@@ -82,3 +81,4 @@ Format: `- [ ] Working title — format — category — main reader`
 - [x] A small eval set that catches LLM feature regressions early → /article/small-eval-set-catch-llm-feature-regressions/ (2026-12-28)
 - [x] Writing a blameless postmortem a client will actually read → /article/blameless-postmortem-client-will-read/ (2026-12-29)
 - [x] Managed or self-hosted WordPress hosting for agency client sites → /article/managed-vs-self-hosted-wordpress-hosting-agency-client-sites/ (2026-12-30)
+- [x] Signs your Laravel migrations have become a deploy risk → /article/signs-laravel-migrations-have-become-deploy-risk/ (2026-12-31)

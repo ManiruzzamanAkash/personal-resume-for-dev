@@ -2,6 +2,14 @@
   "_comment": "Source of truth for the blog index. Each entry is { file, slug, title, date, category, excerpt } so the SEO engine and sitemap can reflect content without parsing every .md. Plain-string entries are still accepted for back-compat.",
   "articles": [
     {
+      "file": "signs-laravel-migrations-have-become-deploy-risk.md",
+      "slug": "signs-laravel-migrations-have-become-deploy-risk",
+      "title": "Signs your Laravel migrations have become a deploy risk",
+      "date": "2026-12-31",
+      "category": "Laravel",
+      "excerpt": "Migrations start as the safest part of a Laravel deploy and slowly become the scariest. Here are the signs I look for, from edited history and model imports to table locks nobody measured, and the fix for each one."
+    },
+    {
       "file": "managed-vs-self-hosted-wordpress-hosting-agency-client-sites.md",
       "slug": "managed-vs-self-hosted-wordpress-hosting-agency-client-sites",
       "title": "Managed or self-hosted WordPress hosting for agency client sites",
