@@ -2,6 +2,14 @@
   "_comment": "Source of truth for the blog index. Each entry is { file, slug, title, date, category, excerpt } so the SEO engine and sitemap can reflect content without parsing every .md. Plain-string entries are still accepted for back-compat.",
   "articles": [
     {
+      "file": "raise-wordpress-plugin-minimum-php-version-without-stranding-users.md",
+      "slug": "raise-wordpress-plugin-minimum-php-version-without-stranding-users",
+      "title": "Raising a WordPress plugin's minimum PHP version without stranding users",
+      "date": "2027-01-01",
+      "category": "WordPress",
+      "excerpt": "Bumping a plugin's Requires PHP header takes one line. Doing it without white screens, silent update freezes or angry support tickets takes a plan. Here is the sequence I use: measure, announce, ship a bridge release, then bump."
+    },
+    {
       "file": "signs-laravel-migrations-have-become-deploy-risk.md",
       "slug": "signs-laravel-migrations-have-become-deploy-risk",
       "title": "Signs your Laravel migrations have become a deploy risk",

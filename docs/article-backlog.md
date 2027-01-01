@@ -14,11 +14,15 @@ Format: `- [ ] Working title — format — category — main reader`
 
 ## Queue
 
-- [ ] Raising a WordPress plugin's minimum PHP version without stranding users — deep-dive — WordPress — engineers
 - [ ] Writing a handover document when you leave a client project — career / leadership — Career — agencies
 - [ ] Next.js or WordPress for a content-heavy marketing site: how I decide — decision guide — React & Frontend — founders
 - [ ] Shaping an audit log for a Laravel admin that compliance will accept — architecture teardown — Architecture — hiring managers
 - [ ] Zero-downtime deploys for a WordPress site on a single server — deep-dive — DevOps & Cloud — agencies
+- [ ] Signs your WooCommerce store's admin is slow for the wrong reasons — problem audit — WooCommerce — store owners
+- [ ] Rate limiting a Laravel API per customer without punishing good clients — deep-dive — Laravel — engineers
+- [ ] Giving a client a useful status update when the project is behind — career / leadership — Career — agencies
+- [ ] Choosing an LLM for a product feature: hosted API, open weights or both — decision guide — AI Engineering — founders
+- [ ] Shaping a React component library shared by a WordPress plugin and a SaaS app — architecture teardown — React & Frontend — hiring managers
 
 ## Done
 
@@ -82,3 +86,4 @@ Format: `- [ ] Working title — format — category — main reader`
 - [x] Writing a blameless postmortem a client will actually read → /article/blameless-postmortem-client-will-read/ (2026-12-29)
 - [x] Managed or self-hosted WordPress hosting for agency client sites → /article/managed-vs-self-hosted-wordpress-hosting-agency-client-sites/ (2026-12-30)
 - [x] Signs your Laravel migrations have become a deploy risk → /article/signs-laravel-migrations-have-become-deploy-risk/ (2026-12-31)
+- [x] Raising a WordPress plugin's minimum PHP version without stranding users → /article/raise-wordpress-plugin-minimum-php-version-without-stranding-users/ (2027-01-01)
