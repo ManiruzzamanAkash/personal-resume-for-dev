@@ -14,7 +14,6 @@ Format: `- [ ] Working title — format — category — main reader`
 
 ## Queue
 
-- [ ] Writing a handover document when you leave a client project — career / leadership — Career — agencies
 - [ ] Next.js or WordPress for a content-heavy marketing site: how I decide — decision guide — React & Frontend — founders
 - [ ] Shaping an audit log for a Laravel admin that compliance will accept — architecture teardown — Architecture — hiring managers
 - [ ] Zero-downtime deploys for a WordPress site on a single server — deep-dive — DevOps & Cloud — agencies
@@ -87,3 +86,4 @@ Format: `- [ ] Working title — format — category — main reader`
 - [x] Managed or self-hosted WordPress hosting for agency client sites → /article/managed-vs-self-hosted-wordpress-hosting-agency-client-sites/ (2026-12-30)
 - [x] Signs your Laravel migrations have become a deploy risk → /article/signs-laravel-migrations-have-become-deploy-risk/ (2026-12-31)
 - [x] Raising a WordPress plugin's minimum PHP version without stranding users → /article/raise-wordpress-plugin-minimum-php-version-without-stranding-users/ (2027-01-01)
+- [x] Writing a handover document when you leave a client project → /article/handover-document-when-leaving-client-project/ (2027-01-02)

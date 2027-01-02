@@ -2,6 +2,14 @@
   "_comment": "Source of truth for the blog index. Each entry is { file, slug, title, date, category, excerpt } so the SEO engine and sitemap can reflect content without parsing every .md. Plain-string entries are still accepted for back-compat.",
   "articles": [
     {
+      "file": "handover-document-when-leaving-client-project.md",
+      "slug": "handover-document-when-leaving-client-project",
+      "title": "Writing a handover document when you leave a client project",
+      "date": "2027-01-02",
+      "category": "Career",
+      "excerpt": "When an engineer leaves a client project, the code stays but the knowledge walks out. Here is the handover document I write: access, how to deploy, what is fragile, what is unfinished, and who to call, tested by someone else before I go."
+    },
+    {
       "file": "raise-wordpress-plugin-minimum-php-version-without-stranding-users.md",
       "slug": "raise-wordpress-plugin-minimum-php-version-without-stranding-users",
       "title": "Raising a WordPress plugin's minimum PHP version without stranding users",
